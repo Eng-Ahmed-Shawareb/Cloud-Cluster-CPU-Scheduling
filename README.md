@@ -1,5 +1,7 @@
 # Cloud-Cluster CPU Scheduling Simulator
 
+![CPU Scheduling Simulator Overview](docs/cloud_cluster_cpu_scheduling_illustration.png)
+
 An **Operating Systems course project** written in Java that simulates CPU scheduling for containerized workloads. The project implements **Preemptive Shortest Job First (SJF)** and a custom **Adaptive Container Scheduler (ACS)** using Round Robin scheduling, priority-based demotion, and aging. It also accounts for context-switching overhead and evaluates scheduler performance using standard CPU scheduling metrics.
 
 ## Project Overview
